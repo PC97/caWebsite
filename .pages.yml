@@ -1,0 +1,54 @@
+media:
+  input: assets/images
+  output: /assets/images
+
+content:
+  - name: posts
+    label: "Blog Posts"
+    type: collection
+    path: _posts
+    format: yaml-frontmatter
+    filename: "{year}-{month}-{day}-{title}.md"
+    view:
+      fields: [title, date]
+      primary: title
+      sort: [date]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+
+      - name: date
+        label: Publish Date
+        type: date
+        required: true
+        options:
+          format: "yyyy-MM-dd"
+
+      - name: layout
+        type: string
+        default: post
+        hidden: true
+
+      - name: author
+        label: Author
+        type: string
+        default: "CA Pranjal Gupta"
+
+      - name: excerpt
+        label: Short Summary
+        type: text
+        description: "Shown on the blog listing page. Keep it to 1-2 sentences."
+
+      - name: image
+        label: Cover Image
+        type: image
+        description: "Optional. Shown at the top of the article and on the blog listing page."
+
+      - name: body
+        label: Article Content
+        type: rich-text

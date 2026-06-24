@@ -20,6 +20,11 @@ description: "Insights on taxation, GST, auditing, and financial planning from C
     {% if site.posts.size > 0 %}
       {% for post in site.posts %}
         <article class="post-card">
+          {% if post.image %}
+          <a href="{{ post.url | relative_url }}">
+            <img src="{{ post.image | relative_url }}" alt="{{ post.title }}" class="post-card-image">
+          </a>
+          {% endif %}
           <p class="post-meta">{{ post.date | date: "%B %-d, %Y" }}</p>
           <h2 class="post-card-title">
             <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
