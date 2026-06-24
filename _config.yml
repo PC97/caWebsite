@@ -12,6 +12,8 @@ author: "CA Pranjal Gupta"
 # Build settings
 markdown: kramdown
 permalink: /blog/:title/
+timezone: Asia/Kolkata
+future: true
 
 plugins:
   - jekyll-sitemap
