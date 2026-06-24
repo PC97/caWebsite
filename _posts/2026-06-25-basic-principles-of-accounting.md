@@ -1,0 +1,21 @@
+---
+title: Basic principles of accounting
+date: 2026-06-25
+layout: post
+author: CA Pranjal Gupta
+excerpt: Testing page
+---
+testingtestingtestingtestingtestingtestingtestingtestingtestingtestingtestingtestingtestingtestingtestingtestingtestingtestingtestingtestingtestingtestingtestingtestingtestingtestingtestingtestingtestingtestingtestingtesting testingtesting
+
+testingtesting
+
+testingtesting
+
+testingtesting
+
+testingtesting
+
+testingtestingtestingtestingtestingtestingtestingtestingtestingtestingtestingtestingtestingtesting
+
+testingtesting
+
