@@ -1,0 +1,35 @@
+---
+layout: default
+title: Blog
+description: "Insights on taxation, GST, auditing, and financial planning from CA Pranjal Gupta."
+---
+
+<section class="page-header">
+  <div class="container">
+    <p class="eyebrow">Insights &amp; Updates</p>
+    <h1>The Blog</h1>
+    <p class="page-header-lead">
+      Practical guidance on taxation, compliance, and financial planning — written for
+      individuals and businesses across NCR.
+    </p>
+  </div>
+</section>
+
+<section class="blog-list">
+  <div class="container narrow">
+    {% if site.posts.size > 0 %}
+      {% for post in site.posts %}
+        <article class="post-card">
+          <p class="post-meta">{{ post.date | date: "%B %-d, %Y" }}</p>
+          <h2 class="post-card-title">
+            <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+          </h2>
+          <p class="post-card-excerpt">{{ post.excerpt | strip_html | truncatewords: 35 }}</p>
+          <a href="{{ post.url | relative_url }}" class="link-arrow">Read more &rarr;</a>
+        </article>
+      {% endfor %}
+    {% else %}
+      <p class="empty-state">No articles published yet. Check back soon.</p>
+    {% endif %}
+  </div>
+</section>

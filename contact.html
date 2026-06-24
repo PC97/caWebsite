@@ -1,0 +1,45 @@
+---
+layout: default
+title: Contact
+description: "Get in touch with CA Pranjal Gupta — Chartered Accountant serving clients across NCR. Email or WhatsApp us directly."
+---
+
+<section class="page-header">
+  <div class="container">
+    <p class="eyebrow">Let's Talk</p>
+    <h1>Contact Us</h1>
+    <p class="page-header-lead">
+      Have a question about taxes, GST, or your business finances? Reach out and we'll respond
+      promptly — most queries are answered within one business day.
+    </p>
+  </div>
+</section>
+
+<section class="contact-section">
+  <div class="container contact-grid">
+
+    <a href="mailto:{{ site.email }}" class="contact-card">
+      <div class="contact-card-icon">✉️</div>
+      <h2>Email Us</h2>
+      <p>Send the details of your query and we'll get back to you with next steps.</p>
+      <span class="contact-card-value">{{ site.email }}</span>
+    </a>
+
+    <a href="https://wa.me/{{ site.whatsapp_number }}" target="_blank" rel="noopener" class="contact-card contact-card-whatsapp">
+      <div class="contact-card-icon">💬</div>
+      <h2>WhatsApp Us</h2>
+      <p>Prefer to chat? Message us directly on WhatsApp for a quick response.</p>
+      <span class="contact-card-value">Start a Chat &rarr;</span>
+    </a>
+
+  </div>
+
+  <div class="container narrow contact-details">
+    <h3>Other Ways to Reach Us</h3>
+    <ul class="contact-info-list">
+      <li><strong>Phone:</strong> <a href="tel:{{ site.phone }}">{{ site.phone }}</a></li>
+      <li><strong>Location:</strong> {{ site.location }}</li>
+      <li><strong>Office Hours:</strong> Monday – Saturday, 10:00 AM – 7:00 PM</li>
+    </ul>
+  </div>
+</section>
